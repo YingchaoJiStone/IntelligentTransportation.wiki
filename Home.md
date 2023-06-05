@@ -201,6 +201,6 @@ Co-Authored-By: Name    Email
 
 The method finds the first occurrence of a word in a text and returns the index. It returns -1 if the word isn't found
 
-Co-Authored-By: Amin Mahmoudifard   aminmah@student.chalmers.se
+Co-Authored-By: Yingchao Ji   gusjiyid@student.gu.se
 
 
